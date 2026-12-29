@@ -1,4 +1,4 @@
-def count_occurrences(nums,target):
+def count_occur(nums,target):
     count=0
     for num in nums:
         if num==target:
